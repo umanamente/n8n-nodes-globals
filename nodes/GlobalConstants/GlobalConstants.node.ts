@@ -7,8 +7,7 @@ export class GlobalConstants implements INodeType {
   description: INodeTypeDescription = {
     displayName: 'Global Constants',
     name: 'globalConstants',
-    // eslint-disable-next-line n8n-nodes-base/node-class-description-icon-not-svg
-    icon: 'file:globals-icon-60px.png',
+    icon: 'file:globals-icon.svg',
     group: ['transform', 'output'],
     version: 1,
     description: 'Global Constants',
