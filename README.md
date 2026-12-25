@@ -1,4 +1,4 @@
-# <img src="nodes/GlobalConstants/globals-icon-60px.png"  height="60" style="margin-bottom: -20px;"> n8n-nodes-globals
+# <img src="nodes/GlobalConstants/globals-icon.svg"  height="60" style="margin-bottom: -20px;"> n8n-nodes-globals
 
 This is an n8n community node. It lets you create global constants that can be used in any workflow.
 
