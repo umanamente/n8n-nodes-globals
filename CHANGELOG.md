@@ -1,3 +1,9 @@
+## [1.1.1](https://github.com/umanamente/n8n-nodes-globals/compare/v1.1.0...v1.1.1) (2026-12-25)
+
+### Bug Fixes
+
+* replace node icon with a sharp SVG version ([#20](https://github.com/umanamente/n8n-nodes-globals/issues/20)) ([cea1f01](https://github.com/umanamente/n8n-nodes-globals/commit/cea1f01b4f2de09b2d7e296d3003aee473a75a84))
+
 ## [1.1.0](https://github.com/umanamente/n8n-nodes-globals/compare/v1.0.3...v1.1.0) (2025-06-20)
 
 
