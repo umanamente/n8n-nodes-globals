@@ -28,6 +28,12 @@
       }
     ],
     [
+      "@semantic-release/npm",
+      {
+        "npmPublish": true
+      }
+    ],
+    [
       "@semantic-release/git",
       {
         "assets": [
@@ -41,12 +47,6 @@
       {
         "path": "semantic-release",
         "name": "${CIRCLE_PROJECT_USERNAME}/${CIRCLE_PROJECT_REPONAME}"
-      }
-    ],
-    [
-      "@semantic-release/npm",
-      {
-        "npmPublish": true
       }
     ]
   ]
